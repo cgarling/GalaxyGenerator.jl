@@ -6,6 +6,6 @@ updates:
     schedule:
       interval: "weekly"
   - package-ecosystem: "julia"
-    directory: "/" # Also covers the [workspace] projects listed in Project.toml
+    directory: "/"
     schedule:
       interval: "weekly"
