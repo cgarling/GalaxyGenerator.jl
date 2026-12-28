@@ -75,7 +75,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DOCUMENTER_KEY: ${{ secrets.DOCUMENTER_KEY }}
       - name: Run doctests
-        shell: DATADEPS_ALWAYS_ACCEPT=true julia --project=docs --color=yes {0}
+        env:
+          DATADEPS_ALWAYS_ACCEPT: 'true'
+        shell: julia --project=docs --color=yes {0}
         run: |
           using Documenter: DocMeta, doctest
           using GalaxyGenerator
